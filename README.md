@@ -6,7 +6,7 @@ O objetivo do projeto é demonstrar boas práticas de desenvolvimento front-end,
 
 ---
 
-## 🚀 Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - HTML5 (estrutura semântica)
 - CSS3
@@ -17,7 +17,7 @@ O objetivo do projeto é demonstrar boas práticas de desenvolvimento front-end,
 
 ---
 
-## 📱 Responsividade
+## Responsividade
 
 O projeto foi desenvolvido seguindo o conceito **Mobile First**, iniciando pelo layout para dispositivos móveis e posteriormente adaptando para telas maiores utilizando **media queries**.
 
@@ -28,7 +28,7 @@ Breakpoints utilizados:
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - Menu responsivo com **hamburger menu**
 - Navegação por âncoras entre seções
@@ -39,7 +39,7 @@ Breakpoints utilizados:
 
 ---
 
-## 📂 Estrutura do projeto
+## Estrutura do projeto
 
 /
 index.html
@@ -64,7 +64,7 @@ O CSS foi dividido em arquivos para facilitar a manutenção:
 
 ---
 
-## 🎯 Seções da página
+## Seções da página
 
 A página é composta pelas seguintes seções:
 
@@ -77,7 +77,7 @@ A página é composta pelas seguintes seções:
 
 ---
 
-## 📌 Conceitos aplicados
+## Conceitos aplicados
 
 Este projeto utiliza diversos conceitos fundamentais de front-end:
 
@@ -91,7 +91,7 @@ Este projeto utiliza diversos conceitos fundamentais de front-end:
 
 ---
 
-## 📬 Contato
+## Contato
 
 Caso queira entrar em contato:
 
@@ -101,6 +101,6 @@ Caso queira entrar em contato:
 
 ---
 
-## 🧑‍💻 Autor
+## Autor
 
 Desenvolvido por **Paulo Galhasso**
